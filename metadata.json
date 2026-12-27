@@ -1,0 +1,6 @@
+{
+  "name": "Krikbuzz Live",
+  "description": "Mobile-first real-time cricket match centre with live WebSocket ball feed, over predictions, moderated fan chat, AI commentary, grounded match Q&A, innings summaries, and offline PWA scorecard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
